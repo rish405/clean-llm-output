@@ -1,0 +1,41 @@
+{
+  "name": "clean-llm-output",
+  "version": "0.1.0",
+  "description": "Clean and sanitize AI model output text and JSON",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --dts --format esm,cjs --minify --clean",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "size": "node -e \"const fs=require('fs'); const p='./dist/index.js'; console.log(fs.existsSync(p)?fs.statSync(p).size:0)\""
+  },
+  "keywords": [
+    "llm",
+    "clean",
+    "json",
+    "sanitize",
+    "gpt",
+    "output"
+  ],
+  "devDependencies": {
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.14"
+  }
+}
