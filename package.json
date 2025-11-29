@@ -33,6 +33,14 @@
     "gpt",
     "output"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rish405/clean-llm-output.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rish405/clean-llm-output/issues"
+  },
+  "homepage": "https://github.com/rish405/clean-llm-output#readme",
   "devDependencies": {
     "tsup": "^8.5.1",
     "typescript": "^5.9.3",
